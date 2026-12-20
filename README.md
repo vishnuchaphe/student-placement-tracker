@@ -41,13 +41,17 @@ The Student Placement Tracker provides a simple dashboard to record job applicat
 
 ```text
 student-placement-tracker/
-│
+├
 ├── client/
 │   ├── src/
 │   │   ├── App.jsx
 │   │   ├── App.css
 │   │   └── ...
 │   └── package.json
+├
+││── screenshots/
+│   ├── Screenshot 1.png
+│   └── Screenshot 2.png
 │
 ├── server/
 │   ├── server.js
@@ -151,3 +155,12 @@ https://github.com/vishnuchaphe/student-placement-tracker
 Vishnu Chaphe
 
 B.Sc. Data Science
+
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/Screenshot%201.png)
+
+### Application Management
+![Application Management](screenshots/Screenshot%202.png)
